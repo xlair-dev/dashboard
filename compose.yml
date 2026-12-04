@@ -1,6 +1,6 @@
 services:
   app:
-    image: ghcr.io/xlair-dev/dashboard:latest@sha256:10779b6b1bd07507a41eaeba5ec4dbd424937c541e3e69a7151cb1e19b381907
+    image: ghcr.io/xlair-dev/dashboard:latest@sha256:f7ef23cd9151632e7854edeca7dd7da49b397b2291704aa5d8af3071d6324fb5
     container_name: xlair-dashboard
     ports:
       - "${HOST_PORT:-3000}:3000"
