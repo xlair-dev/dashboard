@@ -193,7 +193,7 @@ importers:
         version: 3.0.1433(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@cloudscape-design/global-styles':
         specifier: ^1.0.0
-        version: 1.0.72
+        version: 1.0.73
       '@xlair-dev/chart-viewer':
         specifier: github:xlair-dev/chart-viewer#4bbb856331c2ea64b4ae3e3111e420cbce64617f
         version: https://codeload.github.com/xlair-dev/chart-viewer/tar.gz/4bbb856331c2ea64b4ae3e3111e420cbce64617f(react@19.3.1)
@@ -333,8 +333,8 @@ packages:
     peerDependencies:
       react: '>=16.8.0'
 
-  '@cloudscape-design/global-styles@1.0.72':
-    resolution: {integrity: sha512-FqKCsIO46AfGsj7zbvfIguHCrFLIM/oeXLWxN89pngi7Uf0sVgy9gE699dqVkGgV93Odj7AEreRjZeq2/b0Q3w==}
+  '@cloudscape-design/global-styles@1.0.73':
+    resolution: {integrity: sha512-UD41vZa1ZED1cey26BVQNL3lKPh+AomN17GrRxfRu2wWlERAsMeO+4qj5yI24mR0XL5iUK77GW1+eGvnJvI7vQ==}
 
   '@cloudscape-design/test-utils-core@1.0.98':
     resolution: {integrity: sha512-l7nLX9i2IMikL/ucz/gG+89yxB3SMnt8ZbErM6NYh+gldzTZz6SsSV8atFyZ8mBGjVJyKL0EAC0KaEUtj20iug==}
@@ -1606,7 +1606,7 @@ snapshots:
     transitivePeerDependencies:
       - react-dom
 
-  '@cloudscape-design/global-styles@1.0.72': {}
+  '@cloudscape-design/global-styles@1.0.73': {}
 
   '@cloudscape-design/test-utils-core@1.0.98':
     dependencies:
